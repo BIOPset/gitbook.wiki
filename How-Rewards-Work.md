@@ -6,7 +6,6 @@ Rewards are paid in BIOP. This is a governance token which will allow holders to
 
 | Action       | Launch Period Reward(4x)    | Later Period Reward     |
 | :------------- | :----------: | -----------: |
-
 | Stake >2 ETH   | 480 BIOP | 120 BIOP |
 |  Stake <2 ETH | 240 BIOP | 60 BIOP    |
 | Buy an option   | 160 BIOP | 40 BIOP |
