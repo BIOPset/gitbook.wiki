@@ -10,3 +10,5 @@ Rewards are paid in BIOP. This is a governance token which will allow holders to
 |  Stake <2 ETH | 240 BIOP | 60 BIOP    |
 | Buy an option   | 160 BIOP | 40 BIOP |
 | Exercise/Expire an option| 8 BIOP | 2 BIOP |
+
+_This page is a work in progress, the reward amounts are subject to change up until the contracts are live later this week (14/1/21)_
