@@ -1,4 +1,4 @@
-# Playing the house (Liquidity Providers)
+# Playing The House🏘  (Liquidity Providers)
 _Learn how to provide liquidity to BIOPset and earn._
 
 Being a BIOPset LP is designed to be as streamlined as possible. You don't have to deal with any multi transaction setups or approval processes. Anyone anywhere can join the pool with one TX.
