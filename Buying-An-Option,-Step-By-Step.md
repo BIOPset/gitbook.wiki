@@ -10,7 +10,7 @@ Connect your wallet by pressing the “Connect” Button and selecting your prov
 
 ## Step 2: Set Option size
 
-Enter the amount of (ETH) you want to play spend in the red box. It must be less then the amount shown next to “max bet size”. 
+Enter the amount of (ETH) you want to risk in the red box. It must be less then the amount shown next to “max bet size”. 
 
 The amount you can win by picking the direction correctly is shown in the blue box under “WIN”. If your bet is to big you will be shown a message here.
 ![2](https://github.com/BIOPset/gitbook/blob/main/2.png)
