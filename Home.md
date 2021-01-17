@@ -1,6 +1,8 @@
 
 # BIOPset Wiki
 
+Contract Addresses](https://github.com/BIOPset/gitbook/wiki/Contract-Addresses)
+
 FAQ: [here](https://github.com/BIOPset/gitbook/wiki/FAQ)
 
 Guides:
