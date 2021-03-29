@@ -1,6 +1,10 @@
 
 # BIOPset Wiki
 
+THIS IS NOT CURRENT. OLD DOCUMENTATION AND CONTRACT ADDRESSES ARE LISTED HERE FOR EASE OF ACCESS. NOTHING IN THIS REPO IS FOR v4. 
+
+Please refer to [docs.biopset.com](https://docs.biopset.com) for current documentation.
+
 [Contract Addresses](https://github.com/BIOPset/gitbook/wiki/Contract-Addresses)
 
 FAQ: [here](https://github.com/BIOPset/gitbook/wiki/FAQ)
